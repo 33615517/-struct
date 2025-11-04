@@ -1,0 +1,15 @@
+﻿  add.c
+C:\code\data-structure\test.11.3\test.11.3\add.c(10,14): error C2057: 应输入常量表达式
+C:\code\data-structure\test.11.3\test.11.3\add.c(10,13): error C2466: 不能分配常量大小为 0 的数组
+C:\code\data-structure\test.11.3\test.11.3\add.c(10,9): error C2133: “arr”: 未知的大小
+C:\code\data-structure\test.11.3\test.11.3\add.c(11,12): error C2057: 应输入常量表达式
+C:\code\data-structure\test.11.3\test.11.3\add.c(11,10): error C2466: 不能分配常量大小为 0 的数组
+C:\code\data-structure\test.11.3\test.11.3\add.c(11,8): error C2133: “p”: 未知的大小
+C:\code\data-structure\test.11.3\test.11.3\add.c(23,12): warning C4477: “printf”: 格式字符串“%d”需要类型“int”的参数，但可变参数 1 拥有了类型“unsigned __int64”
+      C:\code\data-structure\test.11.3\test.11.3\add.c(23,12):
+      请考虑在格式字符串中使用“%lld”
+      C:\code\data-structure\test.11.3\test.11.3\add.c(23,12):
+      请考虑在格式字符串中使用“%Id”
+      C:\code\data-structure\test.11.3\test.11.3\add.c(23,12):
+      请考虑在格式字符串中使用“%I64d”
+  
