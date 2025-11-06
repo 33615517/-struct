@@ -1,0 +1,76 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\data-structure\\test.11,5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|solutionrelative:test.11,5\\Stack.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|solutionrelative:test.11,5\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|C:\\code\\data-structure\\test.11,5\\test.11,5\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B91F1DD5-DF98-407F-995E-8203A5F1FEF3}|test.11,5\\test.11,5.vcxproj|solutionrelative:test.11,5\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Stack.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.c",
+              "RelativeDocumentMoniker": "test.11,5\\Stack.c",
+              "ToolTip": "C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.c",
+              "RelativeToolTip": "test.11,5\\Stack.c",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-05T15:14:53.797Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Stack.h",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.h",
+              "RelativeDocumentMoniker": "test.11,5\\Stack.h",
+              "ToolTip": "C:\\code\\data-structure\\test.11,5\\test.11,5\\Stack.h",
+              "RelativeToolTip": "test.11,5\\Stack.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-05T15:10:53.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "add.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11,5\\test.11,5\\add.c",
+              "RelativeDocumentMoniker": "test.11,5\\add.c",
+              "ToolTip": "C:\\code\\data-structure\\test.11,5\\test.11,5\\add.c",
+              "RelativeToolTip": "test.11,5\\add.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-05T15:10:17.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
