@@ -1,0 +1,3 @@
+﻿  add.c
+C:\code\data-structure\rest\rest\add.c(34,29): warning C4113: “int (__cdecl *)(ST,ST)”和“_CoreCrtNonSecureSearchSortCompareFunction”的参数列表不同
+  rest.vcxproj -> C:\code\data-structure\rest\x64\Debug\rest.exe
