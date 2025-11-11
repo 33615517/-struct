@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\data-structure\\\u5806\u7684\u5B9E\u73B0\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E382E1C2-D7DD-466D-9CD1-B4E198EE8644}|\u5806\u7684\u5B9E\u73B0\\\u5806\u7684\u5B9E\u73B0.vcxproj|C:\\code\\data-structure\\\u5806\u7684\u5B9E\u73B0\\\u5806\u7684\u5B9E\u73B0\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E382E1C2-D7DD-466D-9CD1-B4E198EE8644}|\u5806\u7684\u5B9E\u73B0\\\u5806\u7684\u5B9E\u73B0.vcxproj|solutionrelative:\u5806\u7684\u5B9E\u73B0\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\\u5806\u7684\u5B9E\u73B0\\\u5806\u7684\u5B9E\u73B0\\add.c",
+              "RelativeDocumentMoniker": "\u5806\u7684\u5B9E\u73B0\\add.c",
+              "ToolTip": "C:\\code\\data-structure\\\u5806\u7684\u5B9E\u73B0\\\u5806\u7684\u5B9E\u73B0\\add.c",
+              "RelativeToolTip": "\u5806\u7684\u5B9E\u73B0\\add.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-11T04:21:31.311Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

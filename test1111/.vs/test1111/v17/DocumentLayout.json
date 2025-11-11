@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\data-structure\\test1111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2F39AAC-DAC5-4DD0-8C27-3F2F582EBA88}|test1111\\test1111.vcxproj|C:\\code\\data-structure\\test1111\\test1111\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F2F39AAC-DAC5-4DD0-8C27-3F2F582EBA88}|test1111\\test1111.vcxproj|solutionrelative:test1111\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\test1111\\test1111\\add.c",
+              "RelativeDocumentMoniker": "test1111\\add.c",
+              "ToolTip": "C:\\code\\data-structure\\test1111\\test1111\\add.c",
+              "RelativeToolTip": "test1111\\add.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-11T05:37:30.078Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
