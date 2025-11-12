@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\data-structure\\niuk\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0CC9BE6-4039-4FB7-8F49-906F12B6B31E}|niuk\\niuk.vcxproj|C:\\code\\data-structure\\niuk\\niuk\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E0CC9BE6-4039-4FB7-8F49-906F12B6B31E}|niuk\\niuk.vcxproj|solutionrelative:niuk\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\niuk\\niuk\\add.c",
+              "RelativeDocumentMoniker": "niuk\\add.c",
+              "ToolTip": "C:\\code\\data-structure\\niuk\\niuk\\add.c",
+              "RelativeToolTip": "niuk\\add.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-12T12:31:29.71Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -10,11 +10,17 @@ void TestHeap1()
     {
         HPPush(&hp, a[i]);
     }
-    printf("%d\n", HPTop(&hp));
-    if (HPEmpty(&hp) == 0)
+    for (size_t i = 0; i < sizeof(a) / sizeof(int); i++)
     {
-        printf("¿Õ\n");
+        a[i]=HPTop(&hp);
+        HPPop(&hp);
     }
+    for (size_t i = 0; i < sizeof(a) / sizeof(int); i++)
+    {
+        printf("%d ", a[i]);
+    }
+
+    
     HPDestroy(&hp);
 }
 
@@ -24,15 +30,6 @@ void HeapSort(int* a, int n)
 {
     // ½µÐò£¬½¨Ð¡¶Ñ
     // ÉýÐò£¬½¨´ó¶Ñ
-    /*for (int i = 1; i < n; i++)
-    {
-        AdjustUp(a, i);
-    }*/
-
-    /*for (int i = 1; i < n; i++)
-    {
-        AdjustUp(a, i);
-    }*/
 
     for (int i = (n - 1 - 1) / 2; i >= 0; i--)
     {
@@ -56,7 +53,7 @@ void TestHeap2()
 
 int main()
 {
-    TestHeap1();
+    TestHeap2();
 
     return 0;
 }
