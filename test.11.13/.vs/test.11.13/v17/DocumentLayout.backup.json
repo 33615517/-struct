@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\code\\data-structure\\test.11.13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\tes.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\test.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 284,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "tes.txt",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt",
+              "RelativeDocumentMoniker": "test.11.13\\tes.txt",
+              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt",
+              "RelativeToolTip": "test.11.13\\tes.txt",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-13T12:08:14.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "test.txt",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt",
+              "RelativeDocumentMoniker": "test.11.13\\test.txt",
+              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt",
+              "RelativeToolTip": "test.11.13\\test.txt",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-13T12:06:23.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "add.c",
+              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c",
+              "RelativeDocumentMoniker": "test.11.13\\add.c",
+              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c*",
+              "RelativeToolTip": "test.11.13\\add.c*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-11-13T08:20:44.982Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
