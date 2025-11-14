@@ -129,6 +129,9 @@
     <Text Include="tes.txt" />
     <Text Include="test.txt" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="student.bin" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

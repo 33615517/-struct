@@ -27,4 +27,9 @@
       <Filter>源文件</Filter>
     </Text>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="student.bin">
+      <Filter>源文件</Filter>
+    </None>
+  </ItemGroup>
 </Project>

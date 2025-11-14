@@ -1,2 +1,3 @@
 ﻿  add.c
+C:\code\data-structure\test.11.13\test.11.13\add.c(10,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
   test.11.13.vcxproj -> C:\code\data-structure\test.11.13\x64\Debug\test.11.13.exe
