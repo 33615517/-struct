@@ -5,18 +5,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\student.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\student.bin||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\tes.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}",
-      "RelativeMoniker": "D:0:0:{74B01BA8-6D9C-41FD-8BA9-5A747252F3CB}|test.11.13\\test.11.13.vcxproj|solutionrelative:test.11.13\\test.txt||{25834150-CD7E-11D0-92DF-00A0C9138C45}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,12 +14,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 284,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
@@ -42,46 +26,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "student.bin",
-              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\student.bin",
-              "RelativeDocumentMoniker": "test.11.13\\student.bin",
-              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\student.bin",
-              "RelativeToolTip": "test.11.13\\student.bin",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-11-14T07:38:18.244Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "tes.txt",
-              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt",
-              "RelativeDocumentMoniker": "test.11.13\\tes.txt",
-              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\tes.txt",
-              "RelativeToolTip": "test.11.13\\tes.txt",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-11-13T12:08:14.467Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "test.txt",
-              "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt",
-              "RelativeDocumentMoniker": "test.11.13\\test.txt",
-              "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\test.txt",
-              "RelativeToolTip": "test.11.13\\test.txt",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
-              "WhenOpened": "2025-11-13T12:06:23.629Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "add.c",
               "DocumentMoniker": "C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c",
               "RelativeDocumentMoniker": "test.11.13\\add.c",
               "ToolTip": "C:\\code\\data-structure\\test.11.13\\test.11.13\\add.c",
               "RelativeToolTip": "test.11.13\\add.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-11-13T08:20:44.982Z",
               "EditorCaption": ""
