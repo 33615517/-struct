@@ -1,0 +1,4 @@
+﻿  add.c
+C:\code\data-structure\erchashudelianshishixian\erchashudelianshishixian\add.c(72,14): warning C4047: “函数”:“BTNode **”与“BTNode *”的间接级别不同
+C:\code\data-structure\erchashudelianshishixian\erchashudelianshishixian\add.c(72,14): warning C4024: “TreeDestory”: 形参和实参 1 的类型不同
+  erchashudelianshishixian.vcxproj -> C:\code\data-structure\erchashudelianshishixian\x64\Debug\erchashudelianshishixian.exe

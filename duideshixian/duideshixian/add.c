@@ -182,6 +182,7 @@ BTNode* CreatBinaryTree()
 	BTNode* node4 = BuyNode(4);
 	BTNode* node5 = BuyNode(5);
 	BTNode* node6 = BuyNode(6);
+	BTNode* node7 = BuyNode(7);
 
 
 	node1->left = node2;
@@ -189,6 +190,7 @@ BTNode* CreatBinaryTree()
 	node2->left = node3;
 	node4->left = node5;
 	node4->right = node6;
+	node5->right = node7;
 
 	return node1;
 }
@@ -197,7 +199,7 @@ void PrevOrder(BTNode* root)
 {
 	if (root == NULL)
 	{
-		printf("N ");
+		//printf("N ");
 		return;
 	}
 
@@ -205,28 +207,30 @@ void PrevOrder(BTNode* root)
 	PrevOrder(root->left);
 	PrevOrder(root->right);
 }
-void PostOrder(BTNode* root)
-{
-	if (root == NULL)
-	{
-		printf("N ");
-		return;
-	}
-	PostOrder(root->left);
-	PostOrder(root->right);
-	printf("%d ", root->data);
-}
+
 void InOrder(BTNode* root)
 {
 	if (root == NULL)
 	{
-		printf("N ");
+		//printf("N ");
 		return;
 	}
 
 	InOrder(root->left);
 	printf("%d ", root->data);
 	InOrder(root->right);
+}
+void PostOrder(BTNode* root)
+{
+	if (root == NULL)
+	{
+		//printf("N ");
+		return;
+	}
+
+	PostOrder(root->left);
+	PostOrder(root->right);
+	printf("%d ", root->data);
 }
 
 int fun(int n)
@@ -277,19 +281,10 @@ int fun(int n)
 //	TreeSize(root->right, psize);
 //}
 
-//int TreeSize(BTNode* root)
-//{
-//	return root == NULL ? 0 :
-//		TreeSize(root->left) + TreeSize(root->right) + 1;
-//}
-//二叉树结点个数 = 1 + 左子树结点个数 + 右子树结点个数 
 int TreeSize(BTNode* root)
 {
-	if (root == 0)
-	{
-		return 0;
-	}
-	return 1 + TreeSize(root->left) + TreeSize(root->right);
+	return root == NULL ? 0 :
+		TreeSize(root->left) + TreeSize(root->right) + 1;
 }
 
 int TreeLeafSize(BTNode* root)
@@ -387,17 +382,120 @@ BTNode* TreeFind(BTNode* root, BTDataType x)
 //	return TreeFind(root->right, x);
 //}
 
+// 二叉树销毁
+void TreeDestory(BTNode* root)
+{
+	if (root == NULL)
+		return;
+
+	TreeDestory(root->left);
+	TreeDestory(root->right);
+	free(root);
+}
+
+#include"Queue.h"
+
+void TreeLevelOrder(BTNode* root)
+{
+	Queue q;
+	QueueInit(&q);
+	if (root)
+		QueuePush(&q, root);
+
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+
+		printf("%d ", front->data);
+
+		if (front->left)
+			QueuePush(&q, front->left);
+
+		if (front->right)
+			QueuePush(&q, front->right);
+	}
+
+	QueueDestroy(&q);
+}
+
+// 判断二叉树是否是完全二叉树
+bool TreeComplete(BTNode* root)
+{
+	Queue q;
+	QueueInit(&q);
+	if (root)
+		QueuePush(&q, root);
+
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+
+		// 遇到第一个空，就可以开始判断，如果队列中还有非空，就不是完全二叉树
+		if (front == NULL)
+		{
+			break;
+		}
+
+		QueuePush(&q, front->left);
+		QueuePush(&q, front->right);
+	}
+
+	while (!QueueEmpty(&q))
+	{
+		BTNode* front = QueueFront(&q);
+		QueuePop(&q);
+
+		// 如果有非空，就不是完全二叉树
+		if (front)
+		{
+			QueueDestroy(&q);
+			return false;
+		}
+	}
+
+	QueueDestroy(&q);
+	return true;
+}
+
+// 插入排序
+void InsertSort(int* a, int n)
+{
+	//  [0, n-1]
+	for (int i = 0; i < n - 1; i++)
+	{
+		// [0,end]有序 end+1位置的值插入[0,end]，保持有序
+		int end = i;
+		int tmp = a[end + 1];
+		while (end >= 0)
+		{
+			if (tmp < a[end])
+			{
+				a[end + 1] = a[end];
+				--end;
+			}
+			else
+			{
+				break;
+			}
+		}
+		a[end + 1] = tmp;
+	}
+}
+
 //int main()
 //{
+//
+//	int a[] = { 2,4,1,7,8,3,9,2 };
+//	InsertSort(a, 8);
+//
 //	BTNode* root = CreatBinaryTree();
-//	printf("%d\n", TreeLeafSize(root));
-//	/*printf("%d\n", TreeSize(root));
-//	printf("%d\n", TreeSize(root));*/
-//	/*PrevOrder(root);*/
-//	/*printf("\n");
+//	PrevOrder(root);
+//	printf("\n");
 //
 //	InOrder(root);
-//	printf("\n");*/
+//	printf("\n");
 //
 //	//printf("%d\n", fun(10000));
 //
@@ -409,19 +507,25 @@ BTNode* TreeFind(BTNode* root, BTDataType x)
 //	TreeSize(root, &size);
 //	printf("TreeSize:%d\n", size);*/
 //
-//	//printf("TreeSize:%d\n", TreeSize(root));
-//	//printf("TreeLeafSize:%d\n", TreeLeafSize(root));
-//	//printf("TreeHeight:%d\n", TreeHeight(root));
-//	//printf("TreeLevelKSize:%d\n", TreeLevelKSize(root, 3));
-//	//printf("TreeLevelKSize:%d\n", TreeLevelKSize(root, 4));
+//	printf("TreeSize:%d\n", TreeSize(root));
+//	printf("TreeLeafSize:%d\n", TreeLeafSize(root));
+//	printf("TreeHeight:%d\n", TreeHeight(root));
+//	printf("TreeLevelKSize:%dn", TreeLevelKSize(root, 3));
+//	printf("TreeLevelKSize:%d\n", TreeLevelKSize(root, 4));
+//
+//	TreeLevelOrder(root);
+//	printf("\n");
+//
+//	TreeDestory(root);
+//	root = NULL;
 //
 //	return 0;
 //}
 int main()
 {
 	BTNode* root = CreatBinaryTree();
-	int k;
-	scanf("%d", &k);
-	printf("%d\n", TreeLevelKSize(root,k));
+	TreeDestory(&root);
+	
+	
 	return 0;
 }
