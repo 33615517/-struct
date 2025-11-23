@@ -1,0 +1,4 @@
+﻿  add.c
+C:\code\data-structure\1\1\add.c(14,9): warning C4090: “初始化”: 不同的“const”限定符
+C:\code\data-structure\1\1\add.c(15,9): warning C4090: “初始化”: 不同的“const”限定符
+  1.vcxproj -> C:\code\data-structure\1\x64\Debug\1.exe
