@@ -256,6 +256,38 @@ int PartSort2(int* a, int left, int right)
     return prev;
 
 }
+// 挖坑法单趟排序（结合三数取中）
+int PartSort3(int* a, int left, int right) 
+{
+    // 三数取中优化：选中位数作为基准，交换到left位置
+    int midIdx = GetMidi(a, left, right);
+    Swap(&a[left], &a[midIdx]); // 将中位数换到left，作为基准
+
+    int key = a[left]; // 基准值
+    int pit = left;    // 初始坑位
+
+    while (left < right)
+    {
+        // 右指针找比key小的元素，填左坑
+        while (left < right && a[right] >= key) 
+        {
+            --right;
+        }
+        a[pit] = a[right];
+        pit = right; // 更新坑位
+
+        // 左指针找比key大的元素，填右坑
+        while (left < right && a[left] <= key)
+        {
+            ++left;
+        }
+        a[pit] = a[left];
+        pit = left; // 更新坑位
+    }
+
+    a[pit] = key; // 基准值填入最终坑位
+    return pit;   // 返回基准位置
+}
 // 避免有序情况下，效率退化
 // 1、随机选key
 // 2、三数取中
@@ -272,9 +304,203 @@ void QuickSort(int* a, int left, int right)
     }
     else
     {
-        int keyi = PartSort1(a, left, right);
+        //int keyi = PartSort1(a, left, right);
+        int keyi = PartSort2(a, left, right);
+       // int keyi = PartSort3(a, left, right);
         // [left, keyi-1] keyi [keyi+1, right]
         QuickSort(a, left, keyi - 1);
         QuickSort(a, keyi + 1, right);
     }
+}
+#include"Stack.h"
+//用栈模拟快速排序
+void QuickSortNonR(int* a, int left, int right)
+{
+    ST st;
+    STInit(&st);
+    STPush(&st, right);
+    STPush(&st, left);
+
+    while (!STEmpty(&st))
+    {
+        int begin = STTop(&st);
+        STPop(&st);
+        int end = STTop(&st);
+        STPop(&st);
+        // 小区间优化：长度<10时用插入排序，跳过后续分治
+        if (end - begin + 1 < 10) 
+        {
+            InsertSort(a + begin, end - begin + 1); // a+begin指向区间起始位置
+            continue; // 跳过后面的PartSort和入栈，处理下一个栈内区间
+        }
+        int keyi = PartSort2(a, begin, end);
+        // [begin, keyi-1] keyi [keyi+1, end]
+        if (keyi + 1 < end)
+        {
+            STPush(&st, end);
+            STPush(&st, keyi + 1);
+        }
+
+        if (begin < keyi - 1)
+        {
+            STPush(&st, keyi - 1);
+            STPush(&st, begin);
+        }
+    }
+
+    STDestroy(&st);
+}
+#include"Queue.h"
+// 用队列实现快速排序（非递归）
+void QuickSortNonR2(int* a, int left, int right)
+{
+    Queue qe;
+    QueueInit(&qe);
+    QueuePush(&qe, left);//先进先出先加左边
+    QueuePush(&qe, right);
+    while (!QueueEmpty(&qe))
+    {
+        int begin = QueueFront(&qe);
+        QueuePop(&qe);
+        int end = QueueFront(&qe);
+        QueuePop(&qe);
+        // 小区间优化：长度<10时用插入排序，跳过后续分治
+        if (end - begin + 1 < 10)
+        {
+            InsertSort(a + begin, end - begin + 1); // a+begin指向区间起始位置
+            continue; // 跳过后面的PartSort和入栈，处理下一个栈内区间
+        }
+        int key = PartSort1(a, begin, end);
+        if (key - 1 > begin)//如果左存在先压左
+        {
+            QueuePush(&qe, begin);
+            QueuePush(&qe, key - 1);
+        }
+        if (key + 1 < end)//如果右存在先压右
+        {
+            QueuePush(&qe, key + 1);
+            QueuePush(&qe, end);
+        }
+    }
+    QueueDestroy(&qe);
+
+}
+// 时间复杂度：O(N * logN)
+// 空间复杂度：O(N)
+// 递归实现归并排序
+void _MergeSort(int* a, int* tmp, int begin, int end)
+{
+    if (begin >= end)
+        return;
+
+    int mid = (begin + end) / 2;
+    // 如果[begin, mid][mid+1, end]有序就可以进行归并了
+    _MergeSort(a, tmp, begin, mid);
+    _MergeSort(a, tmp, mid + 1, end);//分解过程
+
+    // 归并
+    int begin1 = begin, end1 = mid;
+    int begin2 = mid + 1, end2 = end;
+    int i = begin;
+    while (begin1 <= end1 && begin2 <= end2)
+    {
+        if (a[begin1] <= a[begin2])
+        {
+            tmp[i++] = a[begin1++];
+        }
+        else
+        {
+            tmp[i++] = a[begin2++];
+        }
+    }
+
+    while (begin1 <= end1)
+    {
+        tmp[i++] = a[begin1++];
+    }
+
+    while (begin2 <= end2)
+    {
+        tmp[i++] = a[begin2++];
+    }
+
+    memcpy(a + begin, tmp + begin, (end - begin + 1) * sizeof(int));
+}
+
+void MergeSort(int* a, int n)
+{
+    int* tmp = (int*)malloc(sizeof(int) * n);
+    if (tmp == NULL)
+    {
+        perror("malloc fail");
+        return;
+    }
+
+    _MergeSort(a, tmp, 0, n - 1);
+
+    free(tmp);
+    tmp = NULL;
+}
+void MergeSortNonR(int* a, int n)
+{
+    int* tmp = (int*)malloc(sizeof(int) * n);
+    if (tmp == NULL)
+    {
+        perror("malloc fail");
+        return;
+    }
+
+    // gap每组归并数据的数据个数
+    int gap = 1;
+    while (gap < n)
+    {
+        for (int i = 0; i < n; i += 2 * gap)
+        {
+            // [begin1, end1][begin2, end2]
+            int begin1 = i, end1 = i + gap - 1;
+            int begin2 = i + gap, end2 = i + 2 * gap - 1;
+
+            //printf("[%d,%d][%d,%d] ", begin1, end1, begin2, end2);
+
+            // 第二组都越界不存在，这一组就不需要归并
+            if (begin2 >= n)
+                break;
+
+            // 第二的组begin2没越界，end2越界了，需要修正一下，继续归并
+            if (end2 >= n)
+                end2 = n - 1;
+
+            int j = i;
+            while (begin1 <= end1 && begin2 <= end2)
+            {
+                if (a[begin1] <= a[begin2])
+                {
+                    tmp[j++] = a[begin1++];
+                }
+                else
+                {
+                    tmp[j++] = a[begin2++];
+                }
+            }
+
+            while (begin1 <= end1)
+            {
+                tmp[j++] = a[begin1++];
+            }
+
+            while (begin2 <= end2)
+            {
+                tmp[j++] = a[begin2++];
+            }
+
+            memcpy(a + i, tmp + i, sizeof(int) * (end2 - i + 1));
+        }
+
+        //printf("\n");
+
+        gap *= 2;
+    }
+
+    free(tmp);
+    tmp = NULL;
 }
