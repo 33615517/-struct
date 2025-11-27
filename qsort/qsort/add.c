@@ -3,7 +3,7 @@
 void TestOP()
 {
 	srand(time(0));
-	const int N = 100000;
+	const int N = 10000000;
 	int* a1 = (int*)malloc(sizeof(int) * N);
 	int* a2 = (int*)malloc(sizeof(int) * N);
 	int* a3 = (int*)malloc(sizeof(int) * N);
@@ -11,6 +11,7 @@ void TestOP()
 	int* a5 = (int*)malloc(sizeof(int) * N);
 	int* a6 = (int*)malloc(sizeof(int) * N);
 	int* a7 = (int*)malloc(sizeof(int) * N);
+	int* a8 = (int*)malloc(sizeof(int) * N);
 
 	for (int i = 0; i < N; ++i)
 	{
@@ -24,6 +25,7 @@ void TestOP()
 		a5[i] = a1[i];
 		a6[i] = a1[i];
 		a7[i] = a1[i];
+		a8[i] = a1[i];
 	}
 
 	int begin1 = clock();
@@ -37,7 +39,7 @@ void TestOP()
 	//PrintArray(a2, N);
 
 	int begin3 = clock();
-	SelectSort(a3, N);
+	//SelectSort(a3, N);
 	int end3 = clock();
 
 	int begin4 = clock();
@@ -53,16 +55,21 @@ void TestOP()
 	int end6 = clock();
 
 	int begin7 = clock();
-	BubbleSort(a7, N);
+	//BubbleSort(a7, N);
 	int end7 = clock();
+
+	int begin8 = clock();
+	CountSort(a7, N);
+	int end8 = clock();
 
 	printf("InsertSort:%d\n", end1 - begin1);
 	printf("ShellSort:%d\n", end2 - begin2);
-	printf("SelectSort:%d\n", end3 - begin3);
+	//printf("SelectSort:%d\n", end3 - begin3);
 	printf("HeapSort:%d\n", end4 - begin4);
 	printf("QuickSort:%d\n", end5 - begin5);
 	printf("MergeSort:%d\n", end6 - begin6);
-	printf("BubbleSort:%d\n", end7 - begin7);
+	//printf("BubbleSort:%d\n", end7 - begin7);
+	printf("CountSort:%d\n", end8 - begin8);
 
 	free(a1);
 	free(a2);
@@ -72,12 +79,25 @@ void TestOP()
 	free(a6);
 	free(a7);
 }
+//int main()
+//{
+//    /*int arr[] = { 2,5,3,76,9,10,32,11,2 };
+//    PrintArray(arr, sizeof(arr) / sizeof(int));
+//	CountSort(arr, sizeof(arr) / sizeof(int));
+//    PrintArray(arr, sizeof(arr) / sizeof(int));*/
+//    TestOP();
+//    return 0;
+//}
+#include<stdio.h>
+#include<string.h>
 int main()
 {
-    /*int arr[] = { 2,5,3,76,9,10,32,11,2 };
-    PrintArray(arr, sizeof(arr) / sizeof(int));
-	MergeSort(arr, sizeof(arr) / sizeof(int));
-    PrintArray(arr, sizeof(arr) / sizeof(int));*/
-    TestOP();
-    return 0;
+	char arr[100];
+	scanf("%s", arr);
+	int len = strlen(arr);
+	for (int i = len - 1; i >= 0; i--)
+	{
+		printf("%s", arr[i]);
+	}
+	return 0;
 }

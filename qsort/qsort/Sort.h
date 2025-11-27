@@ -39,3 +39,5 @@ void _MergeSort(int* a, int* tmp, int begin, int end);
 void MergeSort(int* a, int n);
 //非递归实现归并排序
 void MergeSortNonR(int* a, int n);
+//计数排序
+void CountSort(int* a, int n);

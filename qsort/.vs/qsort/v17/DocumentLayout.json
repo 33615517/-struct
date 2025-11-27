@@ -3,12 +3,11 @@
   "WorkspaceRootPath": "C:\\code\\data-structure\\qsort\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|solutionrelative:qsort\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|solutionrelative:qsort\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|solutionrelative:qsort\\add.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\Sort.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -17,6 +16,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\Sort.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|solutionrelative:qsort\\Sort.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|solutionrelative:qsort\\Stack.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DB66530-18E4-42A0-AFEB-3E0AE0450480}|qsort\\qsort.vcxproj|C:\\code\\data-structure\\qsort\\qsort\\Stack.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -38,7 +41,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 284,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +53,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": "stdio.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "RelativeToolTip": "..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h",
+              "ViewState": "AgIAAHoCAAAAAAAAAAAiwIQCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-11-27T12:23:45.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Queue.c",
               "DocumentMoniker": "C:\\code\\data-structure\\qsort\\qsort\\Queue.c",
               "RelativeDocumentMoniker": "qsort\\Queue.c",
@@ -58,12 +74,11 @@
               "RelativeToolTip": "qsort\\Queue.c",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-11-26T02:16:23.497Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T02:16:23.497Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Queue.h",
               "DocumentMoniker": "C:\\code\\data-structure\\qsort\\qsort\\Queue.h",
               "RelativeDocumentMoniker": "qsort\\Queue.h",
@@ -71,12 +86,11 @@
               "RelativeToolTip": "qsort\\Queue.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-11-26T02:15:38.573Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T02:15:38.573Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Stack.c",
               "DocumentMoniker": "C:\\code\\data-structure\\qsort\\qsort\\Stack.c",
               "RelativeDocumentMoniker": "qsort\\Stack.c",
@@ -84,12 +98,11 @@
               "RelativeToolTip": "qsort\\Stack.c",
               "ViewState": "AgIAAD8AAAAAAAAAAAAAAFMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
-              "WhenOpened": "2025-11-26T01:58:01.707Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T01:58:01.707Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Stack.h",
               "DocumentMoniker": "C:\\code\\data-structure\\qsort\\qsort\\Stack.h",
               "RelativeDocumentMoniker": "qsort\\Stack.h",
@@ -97,8 +110,7 @@
               "RelativeToolTip": "qsort\\Stack.h",
               "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2025-11-26T01:57:23.881Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-26T01:57:23.881Z"
             },
             {
               "$type": "Document",
@@ -108,7 +120,7 @@
               "RelativeDocumentMoniker": "qsort\\Sort.c",
               "ToolTip": "C:\\code\\data-structure\\qsort\\qsort\\Sort.c",
               "RelativeToolTip": "qsort\\Sort.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAPIBAAAAAAAAAAAAAAICAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-11-24T11:08:12.752Z",
               "EditorCaption": ""
@@ -121,20 +133,20 @@
               "RelativeDocumentMoniker": "qsort\\Sort.h",
               "ToolTip": "C:\\code\\data-structure\\qsort\\qsort\\Sort.h",
               "RelativeToolTip": "qsort\\Sort.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-11-24T11:07:53.611Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "add.c",
               "DocumentMoniker": "C:\\code\\data-structure\\qsort\\qsort\\add.c",
               "RelativeDocumentMoniker": "qsort\\add.c",
               "ToolTip": "C:\\code\\data-structure\\qsort\\qsort\\add.c",
               "RelativeToolTip": "qsort\\add.c",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwGAAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
               "WhenOpened": "2025-11-24T11:06:44.675Z",
               "EditorCaption": ""
